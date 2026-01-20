@@ -1,0 +1,7 @@
+.venv
+.env
+ca.pem
+token.json
+credentials.json
+*pyc
+__pycache__/
